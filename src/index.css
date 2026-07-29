@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-rajdhani {
+    font-family: 'Rajdhani', sans-serif;
+  }
+  .font-mono-tech {
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .clip-hexagon {
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  }
+  .glow-cyan {
+    box-shadow: 0 0 15px rgba(0, 242, 255, 0.35);
+  }
+  .glow-cyan-sm {
+    box-shadow: 0 0 8px rgba(0, 242, 255, 0.25);
+  }
+  .glow-pink {
+    box-shadow: 0 0 15px rgba(255, 80, 110, 0.4);
+  }
+  .bg-cyber-grid {
+    background-image: 
+      linear-gradient(to right, rgba(0, 242, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 242, 255, 0.04) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .bg-cyber-radial {
+    background: radial-gradient(circle at 50% 30%, rgba(0, 219, 231, 0.15) 0%, rgba(10, 10, 10, 0.95) 70%);
+  }
+}
+
+/* Custom Cyberpunk Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d0f;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00dbe7;
+}

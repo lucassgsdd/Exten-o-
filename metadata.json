@@ -1,0 +1,6 @@
+{
+  "name": "MANYFEST HOT",
+  "description": "Central de controle de respostas rápidas, áudios e automação estilo Cyberpunk Neon Protocol para criadores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
